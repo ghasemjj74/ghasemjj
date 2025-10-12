@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورود کاربران</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="hero">
+        <div class="container">
+            <p class="hero__hint">در مرحله اول ثبت نام کاربر از کدور جهت ورود به سایت</p>
+            <p class="hero__description">ابتدا از کنترل پنل سایت موارد خواسته شده جهت ثبت نام با ماژول داده شود<br>این امکان در کنترل پنل قرار داده می شود ، اطلاعات ثبت شده توسط کاربر پس از تایید از همان کاربر مجدد ارسال می گردد</p>
+            <form class="hero__form">
+                <div class="form-group">
+                    <label for="username">username</label>
+                    <input id="username" type="text" placeholder="نام کاربری">
+                </div>
+                <div class="form-group">
+                    <label for="password">password</label>
+                    <input id="password" type="password" placeholder="گذرواژه">
+                </div>
+                <div class="form-actions">
+                    <label class="toggle">
+                        <input type="checkbox" checked>
+                        <span class="toggle__indicator"></span>
+                        ذخیره رمز
+                    </label>
+                    <button type="submit" class="primary-btn">ورود</button>
+                </div>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="info">
+            <div class="container">
+                <h2>اتصال با سرور</h2>
+                <p>جهت اتصال با سرور</p>
+                <div class="info__grid">
+                    <article class="info-card">
+                        <h3>خدمات سایت</h3>
+                        <p>قابلیت اتصال با ماژول های مختلف و یکپارچه سازی داده های سیستمی.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>کنترل پنل</h3>
+                        <p>پنل مدیریتی کامل برای نظارت بر وضعیت سامانه و مدیریت کاربران.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>نطر کاربران</h3>
+                        <p>ثبت بازخورد کاربران با امکان گزارش گیری و تحلیل نظرات.</p>
+                    </article>
+                    <article class="info-card">
+                        <h3>پشتیبانی</h3>
+                        <p>ارائه پشتیبانی ۲۴ ساعته برای رفع مشکلات احتمالی کاربران.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <div class="container">
+                <div class="services__header">
+                    <div>
+                        <h2>خدمات سایت</h2>
+                        <p>معرفی خدمات ویژه برای کاربران سایت</p>
+                    </div>
+                    <button type="button" class="secondary-btn">بیشتر</button>
+                </div>
+                <div class="services__grid">
+                    <div class="service-card yellow">
+                        <h3>خدمات سایت</h3>
+                        <p>پیاده سازی خدمات متنوع در بستر وب با امنیت بالا.</p>
+                    </div>
+                    <div class="service-card pink">
+                        <h3>نطر کاربران</h3>
+                        <p>جمع آوری و نمایش بازخورد کاربران در لحظه.</p>
+                    </div>
+                    <div class="service-card red">
+                        <h3>قیمت</h3>
+                        <p>ارائه طرح های قیمت گذاری متنوع و رقابتی.</p>
+                    </div>
+                    <div class="service-card blue">
+                        <h3>آپدیت سایت</h3>
+                        <p>به روزرسانی مداوم ویژگی ها و رفع باگ ها.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="workflow">
+            <div class="container">
+                <h2>مراحل انجام کار</h2>
+                <p>اقدامات اصلی برای راه اندازی و استفاده از سامانه</p>
+                <ol class="workflow__steps">
+                    <li>ثبت نام کاربر در سیستم</li>
+                    <li>تایید اطلاعات توسط مدیر سیستم</li>
+                    <li>ارسال اطلاعات تایید شده برای کاربر</li>
+                    <li>دسترسی به پنل کاربری</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>تمامی حقوق برای سایت محفوظ است.</p>
+        </div>
+    </footer>
+</body>
+</html>
